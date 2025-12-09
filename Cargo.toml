@@ -1,0 +1,7 @@
+[package]
+name = "aoc-2025"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rootcause = { version = "0.10.0", features = ["std"] }
