@@ -1,3 +1,4 @@
 /target
 inputs
 !inputs/.keep
+fnox.toml

@@ -5,3 +5,11 @@
 ```sh
 cargo run --bin "$day" < "inputs/$day-$question"
 ```
+
+## get-input (day)
+
+> Get input
+
+```sh
+cargo run --bin download_input -- "$day"
+```
